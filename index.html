@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carousel Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="workspace" aria-label="Генератор Instagram-каруселей">
+        <aside class="editor-panel">
+          <div class="brand-row">
+            <div class="brand-mark">CG</div>
+            <div>
+              <p class="eyebrow">Instagram PNG</p>
+              <h1>Carousel Generator</h1>
+            </div>
+          </div>
+
+          <label class="input-label" for="sourceText">Текст карусели</label>
+          <fieldset class="template-switcher" aria-label="Template">
+            <legend>Template</legend>
+            <label>
+              <input type="radio" name="template" value="classic-lime" checked />
+              <span>Classic Lime</span>
+            </label>
+            <label>
+              <input type="radio" name="template" value="hand-sketch" />
+              <span>Hand Sketch</span>
+            </label>
+            <label>
+              <input type="radio" name="template" value="bold-business" />
+              <span>Bold Business</span>
+            </label>
+            <label>
+              <input type="radio" name="template" value="editorial-minimal" />
+              <span>Editorial Minimal</span>
+            </label>
+            <label>
+              <input type="radio" name="template" value="glass-premium" />
+              <span>Glass Premium</span>
+            </label>
+          </fieldset>
+          <fieldset class="decor-switcher" aria-label="Decor intensity">
+            <legend>Decor intensity</legend>
+            <label>
+              <input type="radio" name="decorIntensity" value="none" />
+              <span>None</span>
+            </label>
+            <label>
+              <input type="radio" name="decorIntensity" value="low" />
+              <span>Low</span>
+            </label>
+            <label>
+              <input type="radio" name="decorIntensity" value="medium" checked />
+              <span>Medium</span>
+            </label>
+            <label>
+              <input type="radio" name="decorIntensity" value="high" />
+              <span>High</span>
+            </label>
+          </fieldset>
+          <textarea id="sourceText" spellcheck="true"></textarea>
+
+          <div class="actions">
+            <button id="generateBtn" class="button button-primary" type="button">
+              Сгенерировать карусель
+            </button>
+            <button id="downloadZipBtn" class="button button-secondary" type="button" disabled>
+              Скачать все в ZIP
+            </button>
+          </div>
+
+          <p id="statusText" class="status" role="status">Готово к генерации.</p>
+        </aside>
+
+        <section class="preview-panel">
+          <div class="preview-topline">
+            <div>
+              <p class="eyebrow">Превью</p>
+              <h2>Слайды 1080×1350</h2>
+            </div>
+            <span id="slideCount" class="count-pill">0 слайдов</span>
+          </div>
+          <div id="slidesGrid" class="slides-grid" aria-live="polite"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="decor-rules.js"></script>
+    <script src="decor-engine.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

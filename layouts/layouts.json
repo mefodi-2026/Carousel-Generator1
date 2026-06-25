@@ -1,0 +1,86 @@
+{
+  "cover": {
+    "variants": ["cover-top", "cover-left", "cover-center", "cover-number", "cover-card"],
+    "regions": [
+      { "component": "kicker" },
+      {
+        "component": "inner",
+        "children": [
+          { "component": "label", "text": "Deep dive" },
+          { "component": "title" },
+          { "component": "description" }
+        ]
+      },
+      { "component": "footer" }
+    ]
+  },
+  "text": {
+    "variants": ["text-center", "text-left", "text-airy"],
+    "regions": [
+      { "component": "kicker" },
+      { "component": "inner", "children": [{ "component": "title" }, { "component": "description" }] },
+      { "component": "footer" }
+    ]
+  },
+  "quote": {
+    "variants": ["quote-mark", "quote-card", "quote-editorial"],
+    "regions": [
+      { "component": "kicker" },
+      { "component": "inner", "children": [{ "component": "quoteMark" }, { "component": "title" }, { "component": "description" }] },
+      { "component": "footer" }
+    ]
+  },
+  "comparison": {
+    "variants": ["comparison-split", "comparison-cards", "comparison-before-after"],
+    "regions": [
+      { "component": "kicker" },
+      { "component": "inner", "children": [{ "component": "title" }, { "component": "comparison" }] },
+      { "component": "footer" }
+    ]
+  },
+  "cards": {
+    "variants": ["cards-stack", "cards-grid", "cards-notes"],
+    "regions": [
+      { "component": "kicker" },
+      { "component": "inner", "children": [{ "component": "title" }, { "component": "cards" }] },
+      { "component": "footer" }
+    ]
+  },
+  "checklist": {
+    "variants": ["checklist-list", "checklist-cards", "checklist-steps"],
+    "regions": [
+      { "component": "kicker" },
+      { "component": "inner", "children": [{ "component": "title" }, { "component": "checklist" }] },
+      { "component": "footer" }
+    ]
+  },
+  "big-number": {
+    "variants": ["number-circle", "number-split", "number-badge"],
+    "regions": [
+      { "component": "kicker" },
+      {
+        "component": "inner",
+        "children": [
+          { "component": "number" },
+          { "component": "content", "children": [{ "component": "title" }, { "component": "description" }] }
+        ]
+      },
+      { "component": "footer" }
+    ]
+  },
+  "final-cta": {
+    "variants": ["cta-button", "cta-card", "cta-minimal", "cta-save", "cta-comment"],
+    "regions": [
+      { "component": "kicker" },
+      {
+        "component": "inner",
+        "children": [
+          { "component": "title", "source": "finalTitle" },
+          { "component": "description", "source": "finalDescription" },
+          { "component": "cta" }
+        ]
+      },
+      { "component": "footer" }
+    ]
+  }
+}

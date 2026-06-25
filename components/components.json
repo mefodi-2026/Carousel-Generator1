@@ -1,0 +1,29 @@
+{
+  "components": [
+    "kicker",
+    "footer",
+    "inner",
+    "content",
+    "label",
+    "title",
+    "description",
+    "quoteMark",
+    "cards",
+    "comparison",
+    "checklist",
+    "number",
+    "cta"
+  ],
+  "futureComponents": [
+    "emoji",
+    "sticker",
+    "image",
+    "meme",
+    "arrow",
+    "marker",
+    "timeline",
+    "graph",
+    "glass",
+    "visual-placeholder"
+  ]
+}
